@@ -1,0 +1,5 @@
+# PT-H01 has no compile-time dependency on another vMAR motor.
+# This is a scoped choice for the closed-form quintic reference primitive.
+compile_dependencies=none
+composition_candidates=GeoAlgSpa,CinEstArt,Opt,Contact,CtrlMov
+pin_policy=do_not_add_or_update_dependency_without_a_contract_and_consumer_need

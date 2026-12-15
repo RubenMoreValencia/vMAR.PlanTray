@@ -1,0 +1,11 @@
+etapa,pregunta_de_revision,fuente_o_comando,evidencia_esperada,estado_actual
+SUP-01,¿La candidata recibida está íntegra?,shasum -a 256 -c SHA256SUMS,todas las entradas del manifiesto en OK,aprobado_local_2026-12-14
+SUP-02,¿Qué versión de implementación se revisa?,grep project(vmar_plantray) CMakeLists.txt,0.1.5,aprobado_local_2026-12-14
+SUP-03,¿Qué dependencias de compilación se requieren?,docs/dependencies.lock y CMakeLists.txt principal,compile_dependencies=none y sin find_package vMAR,fuente revisada
+SUP-04,¿En qué máquina y herramientas se ejecutó la aceptación?,scripts/validate_macos.sh y recibos comunicados,Darwin 24.6.0 x86_64 Apple clang 17 CMake 3.21.2 R 4.6.0,aprobado_local_2026-12-14
+SUP-05,¿Pasaron pruebas nativas y sanitizadores?,docs/RESULTADOS_PT_H01_MACOS.md y logs CTest Release y ASan/UBSan,CTest Release 1/1 y ASan/UBSan 1/1 PASS,aprobado_local_2026-12-14
+SUP-06,¿Enlaza un consumidor C externo la instalación?,examples/installed_consumer y log del consumidor,installed PlanTray consumer PASS q=[0.500000,-0.250000] dq=[0.937500,-0.468750],aprobado_local_2026-12-14
+SUP-07,¿Se exportan los símbolos C esperados?,inventario nm generado por la validación nativa,los tres símbolos públicos están presentes,PASS_comunicado_2026-12-14
+SUP-08,¿R llama a la biblioteca compartida instalada?,docs/RESULTADOS_PT_H01_MACOS.md y R_CONSUMER_PASS.txt,R CMD SHLIB y R consumer PASS; 7 intervalos certificados,aprobado_local_2026-12-14
+SUP-09,¿La carpeta local coincide con la candidata antes de publicar?,extraer candidata y repetir SHA256SUMS,todas las entradas en OK y versión CMake 0.1.5,aprobado_local_2026-12-14
+SUP-10,¿Se creó repositorio remoto o release?,fuera de aceptación local,sin escritura remota en este flujo,no_realizado_en_este_alcance

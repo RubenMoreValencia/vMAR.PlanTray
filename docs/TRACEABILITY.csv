@@ -1,0 +1,8 @@
+requirement_id,requirement,implementation,evidence,status
+PT-H01-01,Quintic interpolation of q dq ddq at endpoints,src/plantray.c,API contract and compileable example,implemented_pending_acceptance
+PT-H01-02,Evaluate position velocity acceleration jerk,src/plantray.c,API contract and compileable example,implemented_pending_acceptance
+PT-H01-03,Configurable dimension and caller-owned memory,include/vmar_plantray/plantray.h,API contract,implemented_pending_acceptance
+PT-H01-04,Reject invalid time and nonfinite input,src/plantray.c,Status enum and validation path,implemented_pending_acceptance
+PT-H01-05,Sampled bounds and forbidden coordinate boxes,src/plantray.c,Sampled feasibility API,implemented_pending_acceptance
+PT-H01-06,Interval-bounded position velocity acceleration and coordinate boxes,src/plantray.c,Bernstein convex-hull bounds with adaptive subdivision,implemented_pending_acceptance
+PT-H01-07,Distinguish observed infeasibility from unresolved interval bounds,src/plantray.c,ERR_INFEASIBLE and ERR_UNCERTAIN status paths,implemented_pending_acceptance
